@@ -71,10 +71,17 @@ img.dl_img {
 }
 
 img.ss {
-    width: 100%;
-    max-width: 184px;
-    height: auto;
-    margin: 1px;
+	width: calc(25% - 2px);
+	max-width: 184px;
+	height: auto;
+	margin: 1px;
+	box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+	img.ss {
+		width: calc(50% - 2px);
+	}
 }
 
 img.s {
